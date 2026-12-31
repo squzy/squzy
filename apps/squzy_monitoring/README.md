@@ -130,14 +130,14 @@ Support type: https://github.com/squzy/squzy_proto/blob/master/proto/v1/server.p
   "timeout": 5, - // default timeout is 10 sec
   "httpValue": {
       "method": "GET",
-      "url": "https://api.exchangeratesapi.io/latest?base=USD",
+      "url": "https://allratestoday.com/api/compat/exchangeratesapi/latest?base=USD",
       "headers": {
         "custom": "yes",
       },
       "selectors": [
         {
           "type": 4,
-          "path": "rates.RUB"
+          "path": "rates.GBP"
         }
       ]
     }
